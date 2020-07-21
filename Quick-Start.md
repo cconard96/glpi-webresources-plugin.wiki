@@ -15,4 +15,4 @@ When creating or modifying a resource, a preview will be shown at the bottom of 
  - Color changes happen in realtime and only work for icons. If you change the color while an image is used, it will still be saved. When you switch to an icon, it will automatically get that color.
 
 Resources:
-[FontAwesome Icons](https://fontawesome.com/icons?d=gallery) - GLPI comes with only the free version of FontAwesome, so keep that in mind while picking icons.
+ - [FontAwesome Icons](https://fontawesome.com/icons?d=gallery) - GLPI comes with only the free version of FontAwesome, so keep that in mind while picking icons.
