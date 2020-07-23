@@ -9,6 +9,7 @@ To add a new resource, click the '+' icon as you would to create any other item 
 To view or update resources, you can switch to the Search view using the magnifying class icon.
 
 When creating or modifying a resource, a preview will be shown at the bottom of the form. Some quirks about the preview mode and in general:
+ - If you leave the `icon` field blank and a valid link is entered, you can press the `Refresh icon image` button to automatically pull an icon from the website specified when possible.
  - When a web URL is detected in the `icon` field, you must manually refresh the icon by pressing the refresh button next to the preview (It appears on a URL change). This is to avoid updating the image source for every keystroke.
  - When no web URL is detected in the `icon` field, it is assumed you are trying to use an icon. The icon will try to update on each keystroke since the processing is all client-side. A blank icon means you have an invalid FontAwesome identifier.
  - When the `icon` field is blank, it defaults to a Chrome icon.
